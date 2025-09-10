@@ -25,5 +25,5 @@ gen_template/
 
 */gen/
 
-echo "node_modules/"
+node_modules/
 
